@@ -1,0 +1,6 @@
+com\kaiburr\taskapp\repository\TaskRepository.class
+com\kaiburr\taskapp\model\TaskExecution.class
+com\kaiburr\taskapp\model\Task.class
+com\kaiburr\taskapp\controller\TaskController.class
+com\kaiburr\taskapp\KaiburrTaskApplication.class
+com\kaiburr\taskapp\service\TaskService.class
